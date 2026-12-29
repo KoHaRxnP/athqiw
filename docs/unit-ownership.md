@@ -1,7 +1,16 @@
 # Unit Ownership
 
 ## Can a single entity have multiple units?
-A single entity cannot have multiple Units in a flat structure. However, it can have multidimensional units or assembly units.
+A single entity cannot have multiple Units in a "flat" structure. However, it can have multidimensional units or assembly units. In other words, this is a model in which, even if you own only one Unit, that Unit itself is composed of multiple Units.
+```
+Entity
+  |
+  +-- Unit: CompositeUnit
+        |
+        +-- Component Unit A
+        +-- Component Unit B
+        +-- Component Unit C
+```
 
 ## Is exactly one Unit required?
 Every entity must have exactly one Unit. Even primitives have a [Zero-Unit](zero-unit).
