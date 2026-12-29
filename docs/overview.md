@@ -11,6 +11,10 @@ Athqiw is a Unit-Centric Programming Language. Every language entity has a Unit,
 - Computational capabilities are acquired through Unit Rule implementations.
 - Units can be defined, composed, and constructed recursively.
 - Unit Universe provides the hierarchy for Units and their meta-level associations.
+- Unit Universe and Unit Depth are separate design dimensions.
+- Zero-Unit is a special Unit, not the absence of a Unit; under the current proposal, primitive entities directly use it.
+
+These principles describe the current proposed model. Details marked as open in the individual documents are not finalized language specifications.
 
 ## Core Documentation
 
