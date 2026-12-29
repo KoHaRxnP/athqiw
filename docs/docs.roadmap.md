@@ -1,165 +1,165 @@
 # Documenting Roadmap
 
-Phase 1: Fundamental Definition of a Unit
+This roadmap tracks the design questions that must be answered before Athqiw's language semantics and syntax can be considered complete. Items listed here are work areas, not finalized language features.
+
+## Phase 1: Fundamental Definition of a Unit
 
 - Unit Ontology
   - What is a Unit?
-  - Is a Unit a type of Type?
-  - Are Type and Unit in an inclusion relationship, or are they distinct concepts?
+  - How does a Unit differ from a type?
+  - Are Type and Unit related by inclusion, or are they distinct concepts?
   - Does a Unit define not only the classification of values, but also their meaning, structure, capabilities, and constraints?
 - Unit Identity
-  - Conditions under which two Units are considered identical.
-  - Can Units with different names be the same Unit?
-  - Are Units with the same structure considered identical?
-  - Can Unit identity be determined statically?
+  - Under what conditions are two Units nominally identical?
+  - Can distinct Unit declarations have equivalent structures?
+  - What is the relationship between structural equivalence and behavioral equivalence?
+  - Can Unit identity and structural relationships be determined statically?
 - Unit Ownership
-  - Can a single object have multiple Units?
-  - Is exactly one Unit always required?
-  - Do inheritance, containment, and membership relationships exist among Units?
+  - Can a single entity have multiple directly associated Units?
+  - Is exactly one directly associated Unit always required?
+  - Do inheritance, containment, and classification relationships exist among Units?
 - Unit Semantics
-  - The scope of meaning defined by a Unit.
-  - Division of responsibilities between Units and Unit Rules.
-  - The impact of changes to a Unit’s definition on existing values and functions.
+  - What is the scope of meaning defined by a Unit?
+  - How are responsibilities divided between Units and Unit Rules?
+  - How do changes to a Unit definition affect existing values and functions?
 - Unit Relationships
-  - Equivalence, containment, compatibility, and dependencies between Units.
+  - What are equivalence, containment, compatibility, and dependency relationships between Units?
   - Can users define relationships between Units?
 
-Phase 2: Unit Universe and Recursion
+## Phase 2: Unit Universe and Recursion
 
 - Universe Level
-  - The hierarchical structure of the Universe.
-  - Methods for inferring Universe Levels.
-  - Presence or absence of Universe Polymorphism.
-  - Upper limits and constraints on Universe Levels.
+  - What is the hierarchy of Unit Universes?
+  - How are Universe Levels inferred?
+  - Is Universe Polymorphism supported?
+  - What are the upper limits and constraints on Universe Levels?
 - Unit Depth
-  - Definition of Unit depth.
-  - Independence from the Universe Level.
-  - Definition of the lowest level.
-  - Methods for inferring Unit Depth.
+  - What does Unit Depth measure?
+  - How is Unit Depth independent of Universe Level?
+  - What is the lowest defined Unit Depth?
+  - How is Unit Depth inferred?
 - Unit Self-Reference
-  - Conditions under which a Unit refers to itself.
-  - Difference between self-reference and circular definitions.
-  - Consistency of self-descriptive Units.
+  - Under what conditions can a Unit refer to itself?
+  - What is the difference between self-reference and circular definitions?
+  - How are self-descriptive Units kept consistent?
 - Recursive Unit Definition
-  - Structural Recursion
-  - Mutual Recursion
-  - Rule Recursion
-  - Definition Recursion
-  - Delayed Recursion
-  - Conditions under which recursion is permitted.
-  - Methods for preventing infinite loops.
+  - Structural Recursion.
+  - Mutual Recursion.
+  - Rule Recursion.
+  - Definition Recursion.
+  - Delayed Recursion.
+  - Under what conditions is recursion permitted?
+  - How are non-terminating or inconsistent definitions prevented?
 - Universe Consistency
-  - How to handle cycles between universes.
-  - How to avoid contradictions such as Girard’s Paradox.
-  - The self-descriptiveness of Units and the consistency of logical systems.
+  - How are cycles between universes handled?
+  - How is inconsistency, including paradoxes such as Girard's Paradox, avoided?
+  - How can Units be self-descriptive without making the logical system inconsistent?
 
-Phase 3: Zero-Unit and Unit Information Management
+## Phase 3: Zero-Unit and Unit Information Management
 
 - Zero-Unit Semantics
-  - Is a Zero-Unit a type of Unit?
-  - How is it distinguished from a state where no Unit exists?
-  - Information possessed by the Zero-Unit itself.
+  - Is Zero-Unit a built-in Unit?
+  - How is it distinguished from the absence of a Unit?
+  - What information does Zero-Unit preserve?
+  - Which entities may be directly associated with Zero-Unit?
 - Origin
-  - Definition of the original Unit.
-  - Scope of Origin retention.
-  - Handling cases where there are multiple Origins.
+  - What is the original Unit?
+  - How much Origin information is retained?
+  - How are entities with multiple origins handled?
 - Provenance
-  - Provenance data model.
-  - Scope of operation history retention.
-  - Scope of transformation history retention.
-  - Distinction between static and runtime information.
-  - Method for synthesizing provenance.
+  - What is the provenance data model?
+  - How much operation and transformation history is retained?
+  - Which information is static and which is runtime information?
+  - How is provenance synthesized?
 - Information State
-  - Preserved
-  - Derived
-  - Unknown
-  - Rules for state transitions.
-  - Methods for verifying state.
+  - Preserved.
+  - Derived.
+  - Unknown.
+  - What are the state-transition rules?
+  - How is each state verified?
 - Provenance Integrity
   - Can provenance be modified?
-  - How is the provenance of external inputs handled?
-  - Behavior when provenance is lost.
+  - How is provenance for external inputs handled?
+  - What happens when provenance is lost?
 
-Phase 4：Unit Revocation and Reassignment
+## Phase 4: Unit Revocation and Reassignment
 
 - Unit Revocation
-  - The precise meaning of `:a`.
-  - The precise meaning of `:(n)a`.
-  - The precise meaning of `!:a`.
-  - The relationship between Unit Depth and information content.
-  - The scope of Revoke.
+  - What are the exact semantics of the proposed `:a`, `:(n)a`, and `!:a` forms?
+  - How does Unit Depth relate to retained information?
+  - What is the scope of revocation?
 - Revocation Semantics
-  - What is lost when a Unit is revoked.
-  - What is retained.
-  - Are the values themselves modified?
-  - The implications of revoking multiple times.
+  - What information is lost when a Unit is revoked?
+  - What information is retained?
+  - Are the underlying values modified?
+  - What happens when revocation is applied repeatedly?
 - Unit Reassignment
-  - The precise meaning of `#<Unit>(a)`.
-  - The distinction between restoring the original Unit and assigning an arbitrary Unit.
-  - Prerequisites for Conversion Rules.
-  - Restoration conditions for Preserved, Derived, and Unknown.
+  - What are the exact semantics of the proposed `#<Unit>(a)` form?
+  - How does restoring the original Unit differ from assigning an arbitrary Unit?
+  - What prerequisites do conversion Rules impose?
+  - What are the restoration conditions for Preserved, Derived, and Unknown?
 - Unsafe Reassignment
-  - Definition of Hazardous Operations.
-  - How to isolate hazardous operations.
-  - The necessity of runtime verification.
-  - Behavior when an invalid restoration occurs.
+  - What qualifies as an unsafe operation?
+  - How are unsafe operations isolated?
+  - When is runtime verification necessary?
+  - What happens when restoration is invalid?
 - Reversibility
-  - Reversibility of `Revoke` and `Reassignment`.
-  - Definition of irreversible operations.
-  - Measurement and classification of information loss.
+  - Are revocation and reassignment reversible?
+  - What makes an operation irreversible?
+  - How is information loss measured and classified?
 
-Phase 5：Unit Rule System
+## Phase 5: Unit Rule System
 
 - Rule Semantics
-  - What a rule defines.
-  - What a rule requires.
-  - What a rule guarantees.
-  - The difference between rule implementation and application.
+  - What does a Rule define?
+  - What does a Rule require?
+  - What does a Rule guarantee?
+  - What is the difference between Rule implementation and Rule application?
 - Rule Composition
-  - How rules are composed.
-  - Resolving conflicts between rules.
-  - Rule dependencies.
-  - Recursive composition of rules.
+  - How are Rules composed?
+  - How are conflicts between Rules resolved?
+  - How are Rule dependencies represented?
+  - Is recursive Rule composition allowed?
 - Rule Inheritance
-  - Should rule inheritance be allowed?
-  - How to implement multiple rules.
-  - Overriding rules.
+  - Is Rule inheritance allowed?
+  - How are multiple Rules implemented?
+  - Can Rules be overridden?
 - Rule Polymorphism
-  - Generic rules.
-  - Mechanisms equivalent to higher-kinded rules.
-  - Inference of rule parameters.
+  - Are generic Rules supported?
+  - Are higher-kinded Rule abstractions supported?
+  - How are Rule parameters inferred?
 - Rule Verification
-  - Determining whether an implementation satisfies a Rule.
-  - Static verification and runtime verification.
-  - Is a proof of the Rule required?
+  - How is Rule satisfaction determined?
+  - Which properties are checked statically and which at runtime?
+  - Is a proof of Rule satisfaction required?
 - Rule Coherence
-  - When there are multiple implementations for the same Unit.
-  - Implicit Rule selection.
-  - Resolving implementation ambiguity.
+  - Can multiple implementations exist for the same Unit and Rule?
+  - How are implicit Rule implementations selected?
+  - How is ambiguity resolved?
 
-Phase 6：Unit Transformation and Composition
+## Phase 6: Unit Transformation and Composition
 
 - Unit Transformation
-  - Definition of a transformation.
-  - Determining transformability.
-  - Reversible and irreversible transformations.
-  - Subtransformations.
-  - Transformations involving information loss.
+  - What is a transformation?
+  - How is transformability determined?
+  - Which transformations are reversible or irreversible?
+  - Are partial transformations supported?
+  - How is information loss represented?
 - Transformation Composition
-  - Composition rules for transformations.
-  - Conditions for composable transformations.
-  - Provenance after composition.
+  - What are the composition rules for transformations?
+  - Under what conditions can transformations be composed?
+  - How is provenance maintained after composition?
 - Unit Composition
-  - The precise meaning of $A \otimes B = C$.
-  - How to determine the resulting unit.
-  - Rules required for composition.
-  - Treatment of the associative and commutative laws of composition.
+  - What is the precise meaning of the proposed mathematical relation $A \otimes B = C$?
+  - How is the resulting Unit determined?
+  - Which Rules are required for composition?
+  - Are composition operations associative or commutative?
 - Unit Decomposition
-  - Decomposition of a composed unit.
-  - Conditions for decomposability.
-  - Provenance after decomposition.
+  - How can a composed Unit be decomposed?
+  - Under what conditions is decomposition permitted?
+  - How is provenance maintained after decomposition?
 
-Phase 7: Value and Computation Models
+## Phase 7: Value and Computation Models
 
 - Value Model
   - Primitive Value.
@@ -197,46 +197,46 @@ Phase 7: Value and Computation Models
   - Lifetime.
   - Allocation / Deallocation.
 
-Phase 8：Relationship with Type Theory and Logical Systems
+## Phase 8: Relationship with Type Theory and Logical Systems
 
 - Type-System Relationship
-  - The relationship between types and units.
-  - Definition of type checking.
-  - Definition of unit checking.
-  - Relationship with type inference.
+  - What is the relationship between types and Units?
+  - What is type checking?
+  - What is Unit checking?
+  - How do they relate to type inference?
 - Dependent Types
-  - Can a unit depend on a value?
-  - Does a value affect the definition of a unit?
-  - Presence or absence of dependent functions.
+  - Can a Unit depend on a value?
+  - Can a value affect the definition of a Unit?
+  - Are dependent functions supported?
 - Subtyping
-  - Subtyping relationships between units.
-  - Subtyping determination via unit rules.
+  - What are the subtyping relationships between Units?
+  - Can subtyping be determined through Unit Rules?
 - Proof System
-  - Can the satisfaction of Unit Rules be proven?
-  - Can the validity of Unit Transformations be proven?
-  - Can the safety of Unit Reassignments be proven?
+  - Can satisfaction of Unit Rules be proven?
+  - Can validity of Unit Transformations be proven?
+  - Can safety of Unit Reassignments be proven?
 - Consistency
-  - How to prevent logical contradictions.
-  - Definition of type safety.
-  - The necessity of normalizability.
-  - Conditions for Progress and Preservation to hold.
+  - How are logical contradictions prevented?
+  - What is the definition of type safety?
+  - Is normalizability required?
+  - Under what conditions do Progress and Preservation hold?
 
-Phase 9：Language Specifications and Implementation
+## Phase 9: Language Specifications and Implementation
 
-- Lexical Grammar
-- Complete Syntax Grammar
-- Operator Precedence
-- Name Resolution
-- Scope
-- Module System
-- Import / Export
-- Visibility
-- Generic Syntax
-- Error Diagnostics
-- Standard Library
-- Compiler Architecture
-- Intermediate Representation
-- Optimization
-- Runtime
-- Debugging
-- Package Manager
+- Lexical Grammar.
+- Complete Syntax Grammar.
+- Operator Precedence.
+- Name Resolution.
+- Scope.
+- Module System.
+- Import / Export.
+- Visibility.
+- Generic Syntax.
+- Error Diagnostics.
+- Standard Library.
+- Compiler Architecture.
+- Intermediate Representation.
+- Optimization.
+- Runtime.
+- Debugging.
+- Package Manager.
