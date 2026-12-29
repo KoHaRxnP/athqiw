@@ -122,3 +122,4 @@ The following details remain open and must be specified before the semantics can
 - How Unit Universe levels interact with recursive Unit definitions.
 - Which provenance information is mandatory and which information may be discarded.
 - Which entities qualify as primitives and therefore directly use Zero-Unit.
+- How primitive value categories such as Integer and Float relate to Unit definitions such as the documented `unit Integer` example, given that primitive entities are currently proposed to use Zero-Unit directly.
