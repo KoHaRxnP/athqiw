@@ -37,13 +37,14 @@ At minimum, structural comparison must consider the Unit Rules required or imple
 
 For example, assuming the listed Rule sets are the complete structural descriptions:
 
-```text
-A = { Add, Subtract }
-B = { Add, Subtract }
-
-C = { Add, Subtract, Multiply, Divide }
-D = { Add, Subtract }
-```
+$$
+\begin{aligned}
+A &= \{\mathrm{Add}, \mathrm{Subtract}\} \\
+B &= \{\mathrm{Add}, \mathrm{Subtract}\} \\
+C &= \{\mathrm{Add}, \mathrm{Subtract}, \mathrm{Multiply}, \mathrm{Divide}\} \\
+D &= \{\mathrm{Add}, \mathrm{Subtract}\}
+\end{aligned}
+$$
 
 A and B are structurally equivalent under this simplified model. C and D are not structurally equivalent.
 
@@ -65,16 +66,18 @@ The notation `Inclusion<C, D>` means that C includes the structure required by D
 
 Under this convention, the required structure of D is a subset of the structure provided by C:
 
-```text
-D.required_rules ⊆ C.provided_rules
-```
+$$
+D_{\mathrm{required}} \subseteq C_{\mathrm{provided}}
+$$
 
 For the simplified example:
 
-```text
-C = { Add, Subtract, Multiply, Divide }
-D = { Add, Subtract }
-```
+$$
+\begin{aligned}
+C &= \{\mathrm{Add}, \mathrm{Subtract}, \mathrm{Multiply}, \mathrm{Divide}\} \\
+D &= \{\mathrm{Add}, \mathrm{Subtract}\}
+\end{aligned}
+$$
 
 C includes D. C may satisfy a requirement for D, subject to compatible signatures and constraints.
 
