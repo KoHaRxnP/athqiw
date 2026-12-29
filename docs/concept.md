@@ -18,11 +18,11 @@ Unit associations are recursive: a Unit is an entity and therefore has a Unit of
 
 The intended model is inspired by universe hierarchies such as the one used by Lean 4:
 
-```text
-U0 : U1
-U1 : U2
-U2 : U3
-```
+$$
+U_0 : U_1 \\
+U_1 : U_2 \\
+U_2 : U_3
+$$
 
 This is a conceptual illustration. The exact universe levels, constraints, and treatment of recursive definitions remain to be specified.
 
