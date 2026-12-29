@@ -8,6 +8,8 @@ Here, "ownership" means the semantic association between an entity and its Unit.
 
 An entity cannot have multiple direct Units in a flat association. However, its associated Unit may itself be composite and contain multiple component Units.
 
+The following is a conceptual diagram of this association, not Athqiw source syntax:
+
 ```text
 Entity
   |
@@ -20,7 +22,7 @@ Entity
 
 The entity still has one directly associated Unit: CompositeUnit. Its components describe the internal structure of that Unit; they are not additional direct Units of the entity.
 
-Primitive entities also have exactly one Unit. The special role of Zero-Unit is described in [Zero-Unit](zero-unit.md).
+Primitive entities also have exactly one associated Unit. Under the current Zero-Unit proposal, a primitive's directly associated Unit is Zero-Unit. See [Zero-Unit](zero-unit.md).
 
 ## Composite and Multidimensional Units
 
@@ -28,7 +30,7 @@ A Composite Unit is a Unit whose structure is defined using other Units.
 
 A Multidimensional Unit is a Unit whose meaning includes multiple independent dimensions. It may be represented using component Units, but multidimensionality and composition are not necessarily identical concepts.
 
-An Assembly Unit is a Unit formed by assembling other Units according to explicit composition rules. The exact distinction between Composite, Multidimensional, and Assembly Units remains to be specified in Unit Structure.
+An Assembly Unit is a Unit formed by assembling other Units according to explicit composition rules. The exact distinction between Composite, Multidimensional, and Assembly Units remains to be specified.
 
 ## Relationships Between Units
 
@@ -38,23 +40,27 @@ Relationships between Units must be distinguished by their meaning. In particula
 
 Inheritance defines a derivation relationship between Unit definitions. A derived Unit may extend or specialize the rules and constraints of its base Unit, subject to compatibility rules.
 
+The following conceptual diagram shows direction only; it is not Athqiw source syntax:
+
 ```text
-BaseUnit
-  ^
-  |
-DerivedUnit
+Base Unit
+   ^
+   |
+Derived Unit
 ```
 
-Inheritance does not automatically mean that one Unit physically or structurally contains another Unit. The precise compatibility and substitution rules remain part of the Unit Relationship model.
+Inheritance does not automatically mean that one Unit physically or structurally contains another Unit. The precise compatibility and substitution rules remain to be specified.
 
 ### Containment
 
 Containment describes a structural relationship: a Unit is a component of another Unit's definition.
 
+The following conceptual diagram is not Athqiw source syntax:
+
 ```text
-CompositeUnit
-  +-- ComponentUnitA
-  +-- ComponentUnitB
+Composite Unit
+  +-- Component Unit A
+  +-- Component Unit B
 ```
 
 Containment is relevant to composite or assembly structures. It does not, by itself, imply inheritance or classification.
@@ -63,8 +69,10 @@ Containment is relevant to composite or assembly structures. It does not, by its
 
 Membership assigns a Unit to a category. Classification describes category relationships and does not imply that the category's Unit Rules are inherited by every member.
 
+The following conceptual hierarchy is an example of classification, not Athqiw source syntax:
+
 ```text
-PhysicalQuantity
+Physical Quantity
   |
   +-- Length
         |
@@ -72,7 +80,7 @@ PhysicalQuantity
         +-- Kilometer
 ```
 
-In this example, Meter and Kilometer are classified under Length, and Length is classified under PhysicalQuantity. This diagram represents classification, not necessarily inheritance or containment.
+In this example, Meter and Kilometer are classified under Length, and Length is classified under Physical Quantity. This diagram represents classification, not necessarily inheritance or containment.
 
 ## Relationship Independence
 
