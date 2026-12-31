@@ -1,22 +1,36 @@
 # Unit Revocation
-Since unit has a recursive Unit Universe, operators are provided to reduce the unit by one level, multiple levels, or even down to the lowest level.
 
-## One Level Revocation
-To move it down one level, write it as follows:
+Unit Revocation reduces the Unit information associated with an entity. The design uses the Unit Depth model to describe the amount of Unit information retained.
+
+Unit Depth is independent of Unit Universe levels. Revocation changes the Unit information depth; it must not be described as moving the entity to a lower Universe level.
+
+## One-Level Revocation
+
+The notation for reducing Unit Depth by one level is:
+
 ```athqiw
 :a
 ```
-By writing `:` as a prefix for the definition, It's able to move down one level in the Unit Universe hierarchy.
 
-## Multiple Levels Revocation
-As an example, let's look at a case where we lower it by three levels:
+## Multiple-Level Revocation
+
+The notation for reducing Unit Depth by a specified number of levels is:
+
 ```athqiw
 :(3)a
 ```
 
-## Down to the lowest level
-Units can be reduced all the way down to the lowest level. It’s important to note that even when reduced to the lowest level, units do not disappear. The value at the lowest level is always a primitive, meaning it has a [Zero-Unit](zero-unit).
-To strip units down to the lowest level, write the code as follows:
+In this example, the intended reduction is three Unit Depth levels.
+
+## Revocation to the Lowest Defined Depth
+
+The notation for reducing Unit information to the lowest defined depth is:
+
 ```athqiw
 !:a
 ```
+
+The lowest defined depth does not mean that the entity loses its Unit. the resulting primitive entity is associated with Zero-Unit, which preserves the distinction between a special Unit and the absence of a Unit.
+
+> [!NOTE]
+> The exact Unit Depth model, its lowest level, the interaction with primitive entities, and the information retained by each revocation form remain open design questions.

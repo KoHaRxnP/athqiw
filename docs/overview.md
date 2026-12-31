@@ -1,11 +1,34 @@
 # Overview
 
-Athqiw is an Unit-Centric Programming Language. Everything is a unit.
+Athqiw is a Unit-Centric Programming Language. Every language entity has a Unit, and Units form the central semantic framework of the language.
 
 ## Basic Principles
-- A Unit is a first-class primitive of the language.
-- Every component has a Unit.
-- A Unit itself also has a Unit.
-- Computational capabilities are acquired through the implementation of Unit Rules.
+
+- A Unit is a first-class semantic entity.
+- Every entity has exactly one directly associated Unit.
+- A Unit is itself an entity and therefore also has a Unit.
+- A Unit describes identity, interpretation, constraints, capabilities, and permitted transformations.
+- Computational capabilities are acquired through Unit Rule implementations.
 - Units can be defined, composed, and constructed recursively.
-- The Universe Hierarchy is based on a hierarchical structure.
+- Unit Universe provides the hierarchy for Units and their meta-level associations.
+- Unit Universe and Unit Depth are separate design dimensions.
+- Zero-Unit is a special Unit, not the absence of a Unit; primitive entities directly use it.
+
+> [!IMPORTANT]
+> These principles describe the current proposed model. Details marked as open in the individual documents are not finalized language specifications.
+
+## Core Documentation
+
+- [Concept](concept.md)
+- [Unit Semantics](unit-semantics.md)
+- [Unit Ontology](unit-ontology.md)
+- [Unit Identity](unit-identity.md)
+- [Unit Ownership](unit-ownership.md)
+- [Unit Rule](unit-rule.md)
+- [Unit Composition](unit-composition.md)
+- [Unit Transformation](unit-transformation.md)
+- [Unit Reassignment](unit-reassignment.md)
+- [Unit Revocation](unit-revocation.md)
+- [Zero-Unit](zero-unit.md)
+- [Primitive](primitive.md)
+- [Recursive Unit Definition](recursive-unit-definition.md)
