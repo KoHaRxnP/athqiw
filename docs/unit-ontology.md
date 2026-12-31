@@ -40,7 +40,7 @@ rule Add<R> {
 unit Integer {
     apply Add<Integer> {
         operation add(other: Integer) -> Integer {
-            # ...
+            #- ...
         }
     }
 }

@@ -55,7 +55,7 @@ A Unit does not gain computational capabilities implicitly from its name. It acq
 unit Integer {
     apply Add<Integer> {
         operation add(other: Integer) -> Integer {
-            # ...
+            #- ...
         }
     }
 }

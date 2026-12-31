@@ -4,4 +4,10 @@ pub enum Token {
     Rule,
     Apply,
     Require,
+    Operation,
+    Let,
+    Mut,
+
+    Comma,
+    Lowest, // !:
 }
