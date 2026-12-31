@@ -6,8 +6,6 @@ A Unit is a first-class semantic entity that describes how an entity is identifi
 
 A Unit is not merely a label attached to a value. It participates in the rules that determine what an entity means within the language and which uses of that entity are valid.
 
-This document defines the current proposed semantic model. It does not define final syntax or runtime representation.
-
 ## Entity and Unit
 
 An entity is any element represented by Athqiw, including values, functions, expressions, statements, rules, and definitions.
@@ -16,9 +14,7 @@ Every entity has exactly one directly associated Unit. This does not mean that e
 
 A Unit is itself an entity and therefore also has a Unit. The Unit assigned to a Unit definition belongs to the meta-level model described by Unit Universe. The exact universe-level rules are specified separately.
 
-The current Zero-Unit proposal does not introduce an entity without a Unit. Instead, Zero-Unit is a special built-in Unit used as the directly associated Unit of primitive entities. The exact boundary between primitive entities and other entities remains to be specified.
-
-Conceptually, the association can be represented as follows. This diagram is not Athqiw source syntax:
+Conceptually, the association can be represented as follows:
 
 ```text
 Entity
@@ -51,7 +47,8 @@ A conventional type system commonly classifies entities and constrains the opera
 
 In particular, a Unit can participate in identity, interpretation, constraints, transformation, and provenance. The Unit model is also intended to apply to language elements beyond runtime values, including rules and definitions.
 
-This distinction is a design goal, not a claim that type theory cannot model these concepts. A sufficiently expressive type-theoretic system can encode many of the same structures. Athqiw's distinction must therefore be established by its unified semantics and language rules, rather than by the statement that every entity has a Unit alone.
+> [!NOTE]
+> This distinction is a design goal, not a claim that type theory cannot model these concepts. A sufficiently expressive type-theoretic system can encode many of the same structures. Athqiw's distinction must therefore be established by its unified semantics and language rules, rather than by the statement that every entity has a Unit alone.
 
 A Unit must not be treated as a synonym for a type. A type-like classification may be represented by a Unit or by rules associated with a Unit, but the concepts remain distinct in the semantic model.
 
@@ -63,13 +60,11 @@ An entity associated with that Unit is described by the definition, but it is no
 
 The distinction is conceptual. A Unit definition specifies the Unit; entities may then be associated with that Unit. This description does not prescribe a source-level declaration form or a runtime object layout.
 
-Whether Unit definitions and Unit instances require separate runtime representations is not specified here.
-
 ## Unit Rules
 
 A Unit does not gain computational capabilities merely because of its name. Capabilities are introduced through Unit Rules and their implementations.
 
-The following example uses the currently documented Athqiw Rule and Unit forms:
+The following example uses Athqiw Rule and Unit forms:
 
 ```athqiw
 rule Add<R> {
@@ -79,7 +74,7 @@ rule Add<R> {
 unit Integer {
     apply Add<Integer> {
         operation add(other: Integer) -> Integer {
-            # ...
+            #- ...
         }
     }
 }

@@ -3,7 +3,6 @@
 ## Overview
 
 Unit identity describes when two references designate the same Unit and how distinct Units may be compared.
-
 The following relations answer different questions and must remain separate:
 
 - Nominal Identity: whether two references designate the same Unit declaration.
@@ -12,8 +11,7 @@ The following relations answer different questions and must remain separate:
 - Inclusion: whether one Unit provides the structure required by another Unit.
 
 Structural equivalence, behavioral equivalence, and inclusion do not by themselves establish nominal identity.
-
-This document describes semantic relations. It does not define Athqiw syntax for declaring, aliasing, or comparing Units.
+This document describes semantic relations.
 
 ## Nominal Identity
 
@@ -21,7 +19,8 @@ Two references have the same nominal identity if they resolve to the same Unit d
 
 Two references have different nominal identities if they resolve to different Unit declarations, even when those declarations have identical names or equivalent structures.
 
-Whether Athqiw will support aliases, and how aliases affect declaration identity, remains unspecified. No alias syntax or declaration syntax is defined by this document.
+> [!NOTE]
+> Whether Athqiw will support aliases, and how aliases affect declaration identity, remains unspecified.
 
 ## Structural Equivalence
 
@@ -36,7 +35,8 @@ The structural description may include:
 - Associated Units and other structural relationships.
 - Any additional elements that the language specification declares relevant to structural comparison.
 
-The exact normalization and comparison rules have not yet been specified. In particular, the language must decide whether required Rules and implemented Rules are compared separately or contribute to one normalized structure.
+> [!NOTE]
+> The exact normalization and comparison rules have not yet been specified. In particular, the language must decide whether required Rules and implemented Rules are compared separately or contribute to one normalized structure.
 
 For a simplified illustration, suppose the complete relevant structures of four abstract Units are:
 

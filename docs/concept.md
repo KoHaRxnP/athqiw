@@ -16,7 +16,7 @@ See [Unit Semantics](unit-semantics.md) and [Unit Ontology](unit-ontology.md) fo
 
 Unit associations are recursive: a Unit is an entity and therefore has a Unit of its own. Athqiw uses a hierarchy of universes to organize these meta-level relationships.
 
-The intended model is inspired by universe hierarchies such as the one used by Lean 4. The following is a mathematical illustration of a hierarchy of successive universe levels, not Athqiw source syntax:
+The intended model is inspired by universe hierarchies such as the one used by Lean 4. The following is a mathematical illustration of a hierarchy of successive universe levels:
 
 $$
 \begin{aligned}
@@ -26,9 +26,10 @@ U_2 &:\ U_3
 \end{aligned}
 $$
 
-The exact universe levels, constraints, and treatment of recursive definitions remain to be specified.
-
-A distinction is made between an individual Unit and the Universe that contains it. Unit Universe levels must also remain distinct from Unit Depth, which is addressed separately in the design roadmap.
+> [!NOTE]
+> The exact universe levels, constraints, and treatment of recursive definitions remain to be specified.
+>
+> A distinction is made between an individual Unit and the Universe that contains it. Unit Universe levels must also remain distinct from Unit Depth, which is addressed separately in the design roadmap.
 
 ## Unit Definition
 
@@ -40,7 +41,7 @@ A Unit definition is also an entity and therefore has a Unit. The relationship b
 
 A Unit Rule defines a capability contract or constraint that may be required or implemented by a Unit. It plays a role similar to an interface or trait, but its exact semantics are defined by Athqiw.
 
-The following examples use the currently documented Athqiw Rule and Unit forms:
+The following examples use Athqiw Rule and Unit forms:
 
 ```athqiw
 rule Add<R> {

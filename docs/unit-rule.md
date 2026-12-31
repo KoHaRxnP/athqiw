@@ -14,13 +14,13 @@ rule Subtract<R> {
 unit Integer {
     apply Add<Integer> {
         operation add(other: Integer) -> Integer {
-            # ...
+            #- ...
         }
     }
 
     apply Subtract<Integer> {
         operation subtract(other: Integer) -> Integer {
-            # ...
+            #- ...
         }
     }
 }

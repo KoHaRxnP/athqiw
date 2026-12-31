@@ -11,7 +11,7 @@ Zero-Unit is intended to retain information such as:
 
 Origin and provenance are distinct. Origin identifies the starting Unit; provenance records relevant derivation history.
 
-The following is a conceptual representation of information associated with Zero-Unit. It is not Athqiw source syntax or a finalized compiler data structure:
+The following is a conceptual representation of information associated with Zero-Unit:
 
 ```text
 Zero-Unit
@@ -30,4 +30,5 @@ The compiler is intended to distinguish the following information states:
 | Derived | A new meaning has been derived through an operation or transformation. |
 | Unknown | The relevant Unit meaning cannot be guaranteed from the information available. |
 
-The exact data model, state transitions, integrity guarantees, and amount of provenance retained remain to be specified.
+> [!IMPORTANT]
+> The exact data model, state transitions, integrity guarantees, and amount of provenance retained remain to be specified.

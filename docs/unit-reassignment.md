@@ -2,7 +2,7 @@
 
 Unit Reassignment changes the Unit associated with an entity. One use case is restoring or assigning a Unit after Unit information has been reduced through Unit Revocation.
 
-The following is the proposed notation in the current design. It is not yet a finalized grammar:
+The following is the notation:
 
 ```athqiw
 #<Unit>(a)
@@ -22,4 +22,5 @@ The required conditions depend on the information state maintained by the compil
 | Derived | Reassignment is permitted only when a corresponding Unit Rule justifies the transformation. |
 | Unknown | Explicit verification is required; otherwise the operation must be treated as unsafe or rejected. |
 
-The exact verification model, unsafe-operation mechanism, and conditions for restoring an original Unit remain open design questions.
+> [!NOTE]
+> The exact verification model, unsafe-operation mechanism, and conditions for restoring an original Unit remain open design questions.
